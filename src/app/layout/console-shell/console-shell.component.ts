@@ -131,8 +131,20 @@ readonly nav = [
     }
 
     toggle(): void { this.menu.update(v => !v); }
+
     close(): void  { this.menu.set(false); }
 
     @HostListener('document:keydown.escape')
     onEscape(): void { this.close(); }
+
+  logout() {
+    this.auth.logout().subscribe({
+      next: () => {
+        this.router.navigate(['/']);
+      },
+      error: (error) => {
+        console.error('Logout failed', error);
+      }
+    });
+  }
 }

@@ -40,6 +40,7 @@ export class LandingComponent {
   readonly apps: AppTile[] = [
     { ...this.tile('Holdpoint', 'Holdpoint', true), route: '/console' ,  },
     { ...this.tile('Bookings', 'Bookings', false), route: '/console' ,  },
+    { ...this.tile('kairo', 'kairo', false), route: '/console' ,  },
 
   ];
 
@@ -52,3 +53,7 @@ export class LandingComponent {
     }
   }
 }
+
+
+
+

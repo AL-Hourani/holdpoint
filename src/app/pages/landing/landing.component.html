@@ -1,5 +1,17 @@
 <div class="page">
 
+
+    @if (!auth.initialized()) {
+    <div class="loading-overlay" role="status" aria-live="polite">
+      <div class="loader-container">
+        <div class="loader"></div>
+        <span class="loading-text">Initializing ALHOURANI</span>
+        <span class="loading-subtext">Preparing your workspace...</span>
+      </div>
+    </div>
+  }
+  
+
   <header class="topbar">
     <a routerLink="/" class="brand" aria-label="Alhourani home">
       <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">

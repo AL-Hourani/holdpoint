@@ -121,10 +121,6 @@ export class AuthService {
       {
         withCredentials : true
       }
-    ).pipe(
-      tap(()=>{
-        this.router.navigate(['/'])
-      })
     )
   }
  
